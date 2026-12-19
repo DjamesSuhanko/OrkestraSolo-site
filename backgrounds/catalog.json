@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "id": "orkestra_solo_background",
+      "title": "Orkestra Solo",
+      "description": "Fundo Orkestra Solo para compor seu VideoMusic.",
+      "thumbnail": "orkestra_solo_background.webp",
+      "url": "orkestra_solo_background.webp",
+      "width": 1200,
+      "height": 400,
+      "sizeBytes": 106154,
+      "sha256": "253f6969ff110232e3f268623d25269a5f3bff2b1bff7f5413bc5477be5af5de"
+    },
+    {
+      "id": "orkestra_solo_digital_dark",
+      "title": "Digital Dark",
+      "description": "Fundo digital escuro para compor seu VideoMusic.",
+      "thumbnail": "orkestra_solo_digital_dark.webp",
+      "url": "orkestra_solo_digital_dark.webp",
+      "width": 1200,
+      "height": 400,
+      "sizeBytes": 99420,
+      "sha256": "a8d0c01c18f943e955f3a945053e6d43adaaf93efccae31507d55d2a1f37aba3"
+    },
+    {
+      "id": "orkestra_solo_partitura_antiga",
+      "title": "Partitura antiga",
+      "description": "Fundo de partitura antiga para compor seu VideoMusic.",
+      "thumbnail": "orkestra_solo_partitura_antiga.webp",
+      "url": "orkestra_solo_partitura_antiga.webp",
+      "width": 1200,
+      "height": 400,
+      "sizeBytes": 113692,
+      "sha256": "8d8da01246eb47390b8bf6b3c38286750ee6fa959b3fbc562087217d5452a4fd"
+    }
+  ]
+}
