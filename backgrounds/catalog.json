@@ -55,6 +55,17 @@
       "height": 400,
       "sizeBytes": 170222,
       "sha256": "20589446035e0190e53f8991056f61dbae4084102913063bf98176b75311dc13"
+    },
+    {
+      "id": "orkestra_solo_cyberpunk",
+      "title": "Cyberpunk",
+      "description": "Fundo Cyberpunk para compor seu VideoMusic.",
+      "thumbnail": "orkestra_solo_cyberpunk.webp",
+      "url": "orkestra_solo_cyberpunk.webp",
+      "width": 1200,
+      "height": 400,
+      "sizeBytes": 156392,
+      "sha256": "a4382fc2ecea7e3a53e2be11c6aabe1be35d2bc4068126f542271cd5d184073f"
     }
   ]
 }
